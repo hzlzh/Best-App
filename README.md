@@ -59,6 +59,7 @@ Best App
 <a href="#TextExpander" name="TextExpander">★</a>★★★☆ | [TextExpander] | 短语扩展，快速键入 | $34.95  | [#](http://mac.appstorm.net/reviews/productivity-review/head-to-head-text-expander-mac-software-compared/)
 <a href="#GhostNote" name="GhostNote">★</a>★★★☆ | [GhostNote] | 基于文件的笔记 & 便签 | $4.99  | [#](https://zhuanlan.zhihu.com/pinapps/19971562)
 <a href="#aText" name="aText">★</a>★★★☆ | [aText] | 同 TextExpander 快速键入 | $4.99  | [#](http://mac.appstorm.net/reviews/productivity-review/atext-a-text-expansion-contender/)
+<a href="#Slashtype" name="Slashtype">★</a>★★★☆ | [Slashtype] | 原生 Swift 菜单栏短语扩展工具，支持多 Mac 云同步与 TextExpander/Alfred/Espanso/Raycast 一键导入 | Free / $39 | [#](https://slashtype.co/textexpander-alternative)
 <a href="#Devonthink-Pro" name="Devonthink Pro">★</a>★★★☆ | [Devonthink Pro] | 文件管理/搜索工具，很强大 | $79.95 | [#](http://www.macworld.com/article/1161735/review_devonthink_pro_office_2_2_1_helps_manage_your_data.html)
 <a href="#Ember" name="Ember">★</a>★★★☆  | [Ember] | 设计/素材订阅器及素材管理，如 Dribbble | $32.99 | [#](http://www.theverge.com/2013/7/23/4546974/ember-for-mac-app-evernote-alternative)
 <a href="#Inboard" name="Inboard">★</a>★★★☆  | [Inboard] | 国产设计/素材订阅器及素材管理，如 Dribbble | ¥128 | [#](http://www.waerfa.com/inboard)
@@ -282,6 +283,7 @@ Released under [MIT] LICENSE
 [OmniFocus]: https://www.omnigroup.com/products/omnifocus/
 [Devonthink Pro]: http://www.devontechnologies.com/products/devonthink/overview.html
 [TextExpander]: https://smilesoftware.com/TextExpander/index.html
+[Slashtype]: https://slashtype.co
 [CodeBox]: http://www.codeboxapp.com
 [Slicy]: http://macrabbit.com/slicy/
 [Gemini]: http://macpaw.com/gemini
