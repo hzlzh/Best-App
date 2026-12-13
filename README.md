@@ -147,6 +147,7 @@ Best App
 <a href="#ColorSnapper" name="ColorSnapper">★</a>★★   | [ColorSnapper] | 屏幕取色，只做一件事，做到极致 | $4.99 | [#](http://mac.appstorm.net/reviews/utilities/colorsnapper-a-slick-simple-color-picker-for-the-mac/)
 <a href="#CodeBox" name="CodeBox">★</a>★★   | [CodeBox] | 代码片段收集 | $9.99 | [#](http://mac.appstorm.net/reviews/utilities/codebox-manage-your-snippets-effectively-and-efficiently/)
 <a href="#Slicy" name="Slicy">★</a>★★   | [Slicy] | 快速切图 PSD->IMG，支持@2x | $29 | [#](http://mac.appstorm.net/general/layer-cake-exporting-from-photoshop-was-never-this-tasty/)
+<a href="#SnapApp" name="SnapApp">★</a>★★   | [SnapApp](https://snapapp.im/) | 原生 Mac 截图与标注工具（箭头、文字、高亮免费；模糊、打码、编号步骤、离线 OCR 买断制 Pro） | Free / $19.99 | [#](https://snapapp.im/download)
 
 #### 1.3 服务订阅类
 
