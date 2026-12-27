@@ -33,6 +33,7 @@
 ★★☆☆☆  | Usage ([Usage](https://www.mediaatelier.com/Usage/)) | 记录应用使用时长。 | macOS 免费 |
 ★★★★★  | LICEcap ([LICEcap](http://www.cockos.com/licecap/)) | GIF制作工具 | 开源软件 | 操作简单，录制动图，演示很方便
 ★★★★★  | IINA player([IINA](https://github.com/lhc70000/iina)) | 视频播放器 | 开源软件 | 基于MPV，当前开发活跃问题解决快
+★★★★☆  | [PurePT](https://github.com/meqiangxu/PurePT) | 原生 SwiftUI 打造的 macOS PT 客户端，支持原版 Transmission 与 qBittorrent，默认启用 PT 安全模式与 H&R 保护 | 开源软件 | 支持多服务器舰队管理与 passkey 脱敏
 #### 1.2 开发类
 
 评分   | 名称  | 功能简述 | 单价 | 测评
